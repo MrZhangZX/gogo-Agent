@@ -1,0 +1,652 @@
+{
+  "sourceProject": "../gogo-agent",
+  "copiedFiles": [
+    {
+      "source": "frontend/.gitignore",
+      "destination": "frontend/.gitignore",
+      "sourceSha256": "d50ab07e11fa4bf3b1c7c3312e1d7baeab56cca756832ccf40476823ad2a38b7",
+      "destinationSha256": "d50ab07e11fa4bf3b1c7c3312e1d7baeab56cca756832ccf40476823ad2a38b7",
+      "adaptedSourceLinks": false
+    },
+    {
+      "source": "frontend/eslint.config.js",
+      "destination": "frontend/eslint.config.js",
+      "sourceSha256": "f19395caf80173ffbd41ab74f8eef4fc26c042f84a937de4a6286ec5c13ad401",
+      "destinationSha256": "f19395caf80173ffbd41ab74f8eef4fc26c042f84a937de4a6286ec5c13ad401",
+      "adaptedSourceLinks": false
+    },
+    {
+      "source": "frontend/index.html",
+      "destination": "frontend/index.html",
+      "sourceSha256": "802bff73f103056273b18d331fee9998b84207e96bc5f5d734163163339515c1",
+      "destinationSha256": "802bff73f103056273b18d331fee9998b84207e96bc5f5d734163163339515c1",
+      "adaptedSourceLinks": false
+    },
+    {
+      "source": "frontend/package-lock.json",
+      "destination": "frontend/package-lock.json",
+      "sourceSha256": "1e4043273abeedcc0cb6e85f443bd601263a7ddb44c3a2b517704aad6b47c57d",
+      "destinationSha256": "1e4043273abeedcc0cb6e85f443bd601263a7ddb44c3a2b517704aad6b47c57d",
+      "adaptedSourceLinks": false
+    },
+    {
+      "source": "frontend/package.json",
+      "destination": "frontend/package.json",
+      "sourceSha256": "3eb71ec8647c4a4ed6896231c40ccb3f49518e429964da8f5708fd341bde8972",
+      "destinationSha256": "3eb71ec8647c4a4ed6896231c40ccb3f49518e429964da8f5708fd341bde8972",
+      "adaptedSourceLinks": false
+    },
+    {
+      "source": "frontend/public/favicon.svg",
+      "destination": "frontend/public/favicon.svg",
+      "sourceSha256": "61bc9a161de58248288e6905425d7180f0624c2865007b97d763fdac12043a66",
+      "destinationSha256": "61bc9a161de58248288e6905425d7180f0624c2865007b97d763fdac12043a66",
+      "adaptedSourceLinks": false
+    },
+    {
+      "source": "frontend/public/icons.svg",
+      "destination": "frontend/public/icons.svg",
+      "sourceSha256": "7ca2d67c9c3aebf50cdc8709ee8aacf8cdb8cc7ea6325ea94939caef5da1c53d",
+      "destinationSha256": "7ca2d67c9c3aebf50cdc8709ee8aacf8cdb8cc7ea6325ea94939caef5da1c53d",
+      "adaptedSourceLinks": false
+    },
+    {
+      "source": "frontend/README.md",
+      "destination": "frontend/README.md",
+      "sourceSha256": "bf14fbe337274f08ba3d9c2d6fe3e8723f13c16b605583bff70483717e3d4f3a",
+      "destinationSha256": "bf14fbe337274f08ba3d9c2d6fe3e8723f13c16b605583bff70483717e3d4f3a",
+      "adaptedSourceLinks": false
+    },
+    {
+      "source": "frontend/src/api/admin.ts",
+      "destination": "frontend/src/api/admin.ts",
+      "sourceSha256": "e5843661371409cbbd3aae5dcbc546a07b03ea711e84d46e80d13def62edc182",
+      "destinationSha256": "e5843661371409cbbd3aae5dcbc546a07b03ea711e84d46e80d13def62edc182",
+      "adaptedSourceLinks": false
+    },
+    {
+      "source": "frontend/src/api/auth.ts",
+      "destination": "frontend/src/api/auth.ts",
+      "sourceSha256": "b8c1f72f5a49206837d9b5f1377b1b5b7c4729b8a043380988c14a2283c1282c",
+      "destinationSha256": "b8c1f72f5a49206837d9b5f1377b1b5b7c4729b8a043380988c14a2283c1282c",
+      "adaptedSourceLinks": false
+    },
+    {
+      "source": "frontend/src/api/chat.ts",
+      "destination": "frontend/src/api/chat.ts",
+      "sourceSha256": "39252fbf795a17a7798ed9931d5b784896905da3b661c4346e978bc72377101d",
+      "destinationSha256": "39252fbf795a17a7798ed9931d5b784896905da3b661c4346e978bc72377101d",
+      "adaptedSourceLinks": false
+    },
+    {
+      "source": "frontend/src/api/config.ts",
+      "destination": "frontend/src/api/config.ts",
+      "sourceSha256": "9dd5db60530be96f873eec6a98a6b96cd358e0de32cb56e4fc88f0493ec136fb",
+      "destinationSha256": "9dd5db60530be96f873eec6a98a6b96cd358e0de32cb56e4fc88f0493ec136fb",
+      "adaptedSourceLinks": false
+    },
+    {
+      "source": "frontend/src/api/preference.ts",
+      "destination": "frontend/src/api/preference.ts",
+      "sourceSha256": "f2305d34695cf17a8fd479d356531833130aa2ccb77fa537d491acc6dd060e41",
+      "destinationSha256": "f2305d34695cf17a8fd479d356531833130aa2ccb77fa537d491acc6dd060e41",
+      "adaptedSourceLinks": false
+    },
+    {
+      "source": "frontend/src/api/travel.ts",
+      "destination": "frontend/src/api/travel.ts",
+      "sourceSha256": "e2807877109bcc2183b32ec5ab075642eb526362b5911969d82ba809a08b4d48",
+      "destinationSha256": "e2807877109bcc2183b32ec5ab075642eb526362b5911969d82ba809a08b4d48",
+      "adaptedSourceLinks": false
+    },
+    {
+      "source": "frontend/src/App.css",
+      "destination": "frontend/src/App.css",
+      "sourceSha256": "7bfabe0f69604f243310a2849a2dbe2c4ffbda4856edf0de404bf99419480c8c",
+      "destinationSha256": "7bfabe0f69604f243310a2849a2dbe2c4ffbda4856edf0de404bf99419480c8c",
+      "adaptedSourceLinks": false
+    },
+    {
+      "source": "frontend/src/App.tsx",
+      "destination": "frontend/src/App.tsx",
+      "sourceSha256": "db07d01439bbe564a75f611feeecea3b0c9883532c7c448c2df6c89800d0dbd8",
+      "destinationSha256": "db07d01439bbe564a75f611feeecea3b0c9883532c7c448c2df6c89800d0dbd8",
+      "adaptedSourceLinks": false
+    },
+    {
+      "source": "frontend/src/assets/hero.png",
+      "destination": "frontend/src/assets/hero.png",
+      "sourceSha256": "881ffbcaafc212e49addad08846a5b82761355fa20624253af3477ba33262c5c",
+      "destinationSha256": "881ffbcaafc212e49addad08846a5b82761355fa20624253af3477ba33262c5c",
+      "adaptedSourceLinks": false
+    },
+    {
+      "source": "frontend/src/assets/react.svg",
+      "destination": "frontend/src/assets/react.svg",
+      "sourceSha256": "35ef61ed53b323ae94a16a8ec659b3d0af3880698791133f23b084085ab1c2e5",
+      "destinationSha256": "35ef61ed53b323ae94a16a8ec659b3d0af3880698791133f23b084085ab1c2e5",
+      "adaptedSourceLinks": false
+    },
+    {
+      "source": "frontend/src/assets/vite.svg",
+      "destination": "frontend/src/assets/vite.svg",
+      "sourceSha256": "2f1f6c6f90a0ef7422cbb4cfafcd8ad329c507a18afdc34cc21fa72179b9c54a",
+      "destinationSha256": "2f1f6c6f90a0ef7422cbb4cfafcd8ad329c507a18afdc34cc21fa72179b9c54a",
+      "adaptedSourceLinks": false
+    },
+    {
+      "source": "frontend/src/components/AdminApprovalPage.tsx",
+      "destination": "frontend/src/components/AdminApprovalPage.tsx",
+      "sourceSha256": "7372e6c7a63ec809884089e8c1d1c8eb0872f0521e008f1502701e40dd4c3ca8",
+      "destinationSha256": "7372e6c7a63ec809884089e8c1d1c8eb0872f0521e008f1502701e40dd4c3ca8",
+      "adaptedSourceLinks": false
+    },
+    {
+      "source": "frontend/src/components/AgentMessageBlock.tsx",
+      "destination": "frontend/src/components/AgentMessageBlock.tsx",
+      "sourceSha256": "1ce861d2da9f4392cd33480496b3c92e7511ec33c3157979a8762fa1b3a70154",
+      "destinationSha256": "1ce861d2da9f4392cd33480496b3c92e7511ec33c3157979a8762fa1b3a70154",
+      "adaptedSourceLinks": false
+    },
+    {
+      "source": "frontend/src/components/BookingResultCard.tsx",
+      "destination": "frontend/src/components/BookingResultCard.tsx",
+      "sourceSha256": "82a7e6b5725041a0f805cfd846d8d68ca5b77c327c82f4a4febd624cbe191542",
+      "destinationSha256": "82a7e6b5725041a0f805cfd846d8d68ca5b77c327c82f4a4febd624cbe191542",
+      "adaptedSourceLinks": false
+    },
+    {
+      "source": "frontend/src/components/ChatWindow.tsx",
+      "destination": "frontend/src/components/ChatWindow.tsx",
+      "sourceSha256": "2f1ddbbff5ed63045fb4a887388e4d4a31e88812de9abbe519283eefb38dd700",
+      "destinationSha256": "2f1ddbbff5ed63045fb4a887388e4d4a31e88812de9abbe519283eefb38dd700",
+      "adaptedSourceLinks": false
+    },
+    {
+      "source": "frontend/src/components/LoginPage.tsx",
+      "destination": "frontend/src/components/LoginPage.tsx",
+      "sourceSha256": "5322644b0d52639a9532a5b2418e124baad7509d40f18d78ff991584f092ca0f",
+      "destinationSha256": "5322644b0d52639a9532a5b2418e124baad7509d40f18d78ff991584f092ca0f",
+      "adaptedSourceLinks": false
+    },
+    {
+      "source": "frontend/src/components/MyTravelPage.tsx",
+      "destination": "frontend/src/components/MyTravelPage.tsx",
+      "sourceSha256": "a8a64df130995d756406781dbac6fbefc2b1af2e6578a46eac7cc324561582a3",
+      "destinationSha256": "a8a64df130995d756406781dbac6fbefc2b1af2e6578a46eac7cc324561582a3",
+      "adaptedSourceLinks": false
+    },
+    {
+      "source": "frontend/src/components/PreferencePage.tsx",
+      "destination": "frontend/src/components/PreferencePage.tsx",
+      "sourceSha256": "d9ec651695c977b8e124456536c702110bb3d1c966d955b353d9846a4b7877c6",
+      "destinationSha256": "d9ec651695c977b8e124456536c702110bb3d1c966d955b353d9846a4b7877c6",
+      "adaptedSourceLinks": false
+    },
+    {
+      "source": "frontend/src/components/ProcessingPanel.tsx",
+      "destination": "frontend/src/components/ProcessingPanel.tsx",
+      "sourceSha256": "cc203f693fd2db71cba0968ae9f554ed5d3c1ce8b37f174e96b7450575325331",
+      "destinationSha256": "cc203f693fd2db71cba0968ae9f554ed5d3c1ce8b37f174e96b7450575325331",
+      "adaptedSourceLinks": false
+    },
+    {
+      "source": "frontend/src/components/ProgressCard.tsx",
+      "destination": "frontend/src/components/ProgressCard.tsx",
+      "sourceSha256": "54359ed81660413e792e4f94ff8bc5f0a3d3a41e5b7765b92199d4a19fab8dfe",
+      "destinationSha256": "54359ed81660413e792e4f94ff8bc5f0a3d3a41e5b7765b92199d4a19fab8dfe",
+      "adaptedSourceLinks": false
+    },
+    {
+      "source": "frontend/src/components/Sidebar.tsx",
+      "destination": "frontend/src/components/Sidebar.tsx",
+      "sourceSha256": "7a9ca9334f0dd52b287d040df57361485f70994aac99e68b047a2a8eeb53f66b",
+      "destinationSha256": "7a9ca9334f0dd52b287d040df57361485f70994aac99e68b047a2a8eeb53f66b",
+      "adaptedSourceLinks": false
+    },
+    {
+      "source": "frontend/src/components/TravelResultCard.tsx",
+      "destination": "frontend/src/components/TravelResultCard.tsx",
+      "sourceSha256": "4bf2655542866b0e7618b1132775e5daecafae1b3332f5be58f1da826d7abe9d",
+      "destinationSha256": "4bf2655542866b0e7618b1132775e5daecafae1b3332f5be58f1da826d7abe9d",
+      "adaptedSourceLinks": false
+    },
+    {
+      "source": "frontend/src/components/UserInteractionCard.tsx",
+      "destination": "frontend/src/components/UserInteractionCard.tsx",
+      "sourceSha256": "3d3b336653d7f5a670c5112f88639a48191ddbd9a960da8c91adab6add089069",
+      "destinationSha256": "3d3b336653d7f5a670c5112f88639a48191ddbd9a960da8c91adab6add089069",
+      "adaptedSourceLinks": false
+    },
+    {
+      "source": "frontend/src/index.css",
+      "destination": "frontend/src/index.css",
+      "sourceSha256": "6c2034690bcfc0f8101acec9136863de7bf299db1c68e7b5549ea98ba5abb9b3",
+      "destinationSha256": "6c2034690bcfc0f8101acec9136863de7bf299db1c68e7b5549ea98ba5abb9b3",
+      "adaptedSourceLinks": false
+    },
+    {
+      "source": "frontend/src/main.tsx",
+      "destination": "frontend/src/main.tsx",
+      "sourceSha256": "484f93f3048565a86a47e308f5a12ee27aa12f5291f3b52a4bb5dc03d887dbc7",
+      "destinationSha256": "484f93f3048565a86a47e308f5a12ee27aa12f5291f3b52a4bb5dc03d887dbc7",
+      "adaptedSourceLinks": false
+    },
+    {
+      "source": "frontend/src/store/authStore.ts",
+      "destination": "frontend/src/store/authStore.ts",
+      "sourceSha256": "ecd5353782a5b691429e6ce7bec3c44d6fcae029f76348c9aa2818799a221f43",
+      "destinationSha256": "ecd5353782a5b691429e6ce7bec3c44d6fcae029f76348c9aa2818799a221f43",
+      "adaptedSourceLinks": false
+    },
+    {
+      "source": "frontend/src/store/chatStore.ts",
+      "destination": "frontend/src/store/chatStore.ts",
+      "sourceSha256": "909959c8ab237036fd79c8e5ea553cede84b392771c435dcd7da172ef4a62f0c",
+      "destinationSha256": "909959c8ab237036fd79c8e5ea553cede84b392771c435dcd7da172ef4a62f0c",
+      "adaptedSourceLinks": false
+    },
+    {
+      "source": "frontend/src/store/uiStore.ts",
+      "destination": "frontend/src/store/uiStore.ts",
+      "sourceSha256": "b011d0ef190398870f73ba2de3e5353b1c7736f1507decf25edfb20903a2340c",
+      "destinationSha256": "b011d0ef190398870f73ba2de3e5353b1c7736f1507decf25edfb20903a2340c",
+      "adaptedSourceLinks": false
+    },
+    {
+      "source": "frontend/src/types/index.ts",
+      "destination": "frontend/src/types/index.ts",
+      "sourceSha256": "b19c7295243cf5c9012128aa206b90582901b480d6828780abee5ec1a2ac6d08",
+      "destinationSha256": "b19c7295243cf5c9012128aa206b90582901b480d6828780abee5ec1a2ac6d08",
+      "adaptedSourceLinks": false
+    },
+    {
+      "source": "frontend/tsconfig.app.json",
+      "destination": "frontend/tsconfig.app.json",
+      "sourceSha256": "61ab483a94a0556e57ea95cc7353bb07b9f3084c0691364070bbf853910646e8",
+      "destinationSha256": "61ab483a94a0556e57ea95cc7353bb07b9f3084c0691364070bbf853910646e8",
+      "adaptedSourceLinks": false
+    },
+    {
+      "source": "frontend/tsconfig.json",
+      "destination": "frontend/tsconfig.json",
+      "sourceSha256": "ad28d132ee48d6e23917cf5827cace785d0fc01a44ca68b0dda51cc8c3fd3f52",
+      "destinationSha256": "ad28d132ee48d6e23917cf5827cace785d0fc01a44ca68b0dda51cc8c3fd3f52",
+      "adaptedSourceLinks": false
+    },
+    {
+      "source": "frontend/tsconfig.node.json",
+      "destination": "frontend/tsconfig.node.json",
+      "sourceSha256": "e0f1936992f77a707102795e8ea311ae74cb54de87b221bb32b44055af66ff7e",
+      "destinationSha256": "e0f1936992f77a707102795e8ea311ae74cb54de87b221bb32b44055af66ff7e",
+      "adaptedSourceLinks": false
+    },
+    {
+      "source": "frontend/vite.config.ts",
+      "destination": "frontend/vite.config.ts",
+      "sourceSha256": "5cabb639b6b62e19064337abc9f5b4fda0f83e50a47396ca9a3bba388abfdd13",
+      "destinationSha256": "5cabb639b6b62e19064337abc9f5b4fda0f83e50a47396ca9a3bba388abfdd13",
+      "adaptedSourceLinks": false
+    },
+    {
+      "source": "docs/API接口清单.md",
+      "destination": "docs/API接口清单.md",
+      "sourceSha256": "23f5161889ac940ef25d0f0757437e78af528aa2a492390bb917984badde7449",
+      "destinationSha256": "956caf627c0ff5492c843d12292223e23aec1cb900c9de4b7f256fbc5ca7a0d0",
+      "adaptedSourceLinks": true
+    },
+    {
+      "source": "docs/项目流程文档.md",
+      "destination": "docs/项目流程文档.md",
+      "sourceSha256": "7b54259e92a74ca78ef00da055209ab1933b370b6c24e731d4f34a3bf33bc7f6",
+      "destinationSha256": "7b54259e92a74ca78ef00da055209ab1933b370b6c24e731d4f34a3bf33bc7f6",
+      "adaptedSourceLinks": false
+    },
+    {
+      "source": "src/main/resources/city-tier.yml",
+      "destination": "resources/city-tier.yml",
+      "sourceSha256": "fb9267129d50320a3880c91a25ad753d2fdb898c9f3a614d5b457bc573b39f61",
+      "destinationSha256": "fb9267129d50320a3880c91a25ad753d2fdb898c9f3a614d5b457bc573b39f61",
+      "adaptedSourceLinks": false
+    },
+    {
+      "source": "src/main/resources/dataset/business_travel_guidelines.docx",
+      "destination": "resources/dataset/business_travel_guidelines.docx",
+      "sourceSha256": "b6b66cee24fc3c7a4ca406f5d4313da223ad5e5601586eabcd39f446361282d8",
+      "destinationSha256": "b6b66cee24fc3c7a4ca406f5d4313da223ad5e5601586eabcd39f446361282d8",
+      "adaptedSourceLinks": false
+    },
+    {
+      "source": "src/main/resources/dataset/business_travel_policy.docx",
+      "destination": "resources/dataset/business_travel_policy.docx",
+      "sourceSha256": "0400db6632781574d0587219a6ff63f6c449a390af8465f8cd84369ddbc04340",
+      "destinationSha256": "0400db6632781574d0587219a6ff63f6c449a390af8465f8cd84369ddbc04340",
+      "adaptedSourceLinks": false
+    },
+    {
+      "source": "src/main/resources/dataset/tourist_attraction.xlsx",
+      "destination": "resources/dataset/tourist_attraction.xlsx",
+      "sourceSha256": "4f3f603c5ee3a6d34818a8a9d2ef332874c2b3968aff90b09486d37d3bc22496",
+      "destinationSha256": "4f3f603c5ee3a6d34818a8a9d2ef332874c2b3968aff90b09486d37d3bc22496",
+      "adaptedSourceLinks": false
+    },
+    {
+      "source": "src/main/resources/db/schema.sql",
+      "destination": "resources/db/schema.sql",
+      "sourceSha256": "4357ef2ee7baf623b47026cf42489198b17c0ea56ab050d2845ccccf0121d1e6",
+      "destinationSha256": "4357ef2ee7baf623b47026cf42489198b17c0ea56ab050d2845ccccf0121d1e6",
+      "adaptedSourceLinks": false
+    },
+    {
+      "source": "src/main/resources/intent-seed.yml",
+      "destination": "resources/intent-seed.yml",
+      "sourceSha256": "8a283ea4455148348cf4445e8bcd36fdc775a1074ebfa7cd4d2827aad27cd40f",
+      "destinationSha256": "8a283ea4455148348cf4445e8bcd36fdc775a1074ebfa7cd4d2827aad27cd40f",
+      "adaptedSourceLinks": false
+    },
+    {
+      "source": "src/main/resources/prompts/booking-agent-system.md",
+      "destination": "resources/prompts/booking-agent-system.md",
+      "sourceSha256": "62b4f805a3a369d288bfb57a1b15e5323f09afa5321c4550d6c686584a6cede0",
+      "destinationSha256": "62b4f805a3a369d288bfb57a1b15e5323f09afa5321c4550d6c686584a6cede0",
+      "adaptedSourceLinks": false
+    },
+    {
+      "source": "src/main/resources/prompts/conversation-title-agent-system.md",
+      "destination": "resources/prompts/conversation-title-agent-system.md",
+      "sourceSha256": "85bb057b09cb982fecbb7e459c610c5091242a22d67852a60e09ce3981c6252c",
+      "destinationSha256": "85bb057b09cb982fecbb7e459c610c5091242a22d67852a60e09ce3981c6252c",
+      "adaptedSourceLinks": false
+    },
+    {
+      "source": "src/main/resources/prompts/fragments/time-rules.md",
+      "destination": "resources/prompts/fragments/time-rules.md",
+      "sourceSha256": "d8a5a5616d60be93380963e63a9c083729a4d6f602208d0bbaa20822cfd54d20",
+      "destinationSha256": "d8a5a5616d60be93380963e63a9c083729a4d6f602208d0bbaa20822cfd54d20",
+      "adaptedSourceLinks": false
+    },
+    {
+      "source": "src/main/resources/prompts/info-agent-system.md",
+      "destination": "resources/prompts/info-agent-system.md",
+      "sourceSha256": "26ac32f1340e1a66b250fdd32f5fee3ca490eb660502aae79072c5880bd870ff",
+      "destinationSha256": "26ac32f1340e1a66b250fdd32f5fee3ca490eb660502aae79072c5880bd870ff",
+      "adaptedSourceLinks": false
+    },
+    {
+      "source": "src/main/resources/prompts/intent-recognition-agent-system.md",
+      "destination": "resources/prompts/intent-recognition-agent-system.md",
+      "sourceSha256": "43d4c01ac43274ffaed6f062fb8e0f76ae589049f45b1544177080e3b61f1ec1",
+      "destinationSha256": "43d4c01ac43274ffaed6f062fb8e0f76ae589049f45b1544177080e3b61f1ec1",
+      "adaptedSourceLinks": false
+    },
+    {
+      "source": "src/main/resources/prompts/itinerary-manage-agent-system.md",
+      "destination": "resources/prompts/itinerary-manage-agent-system.md",
+      "sourceSha256": "ca95809e38da140e4aa1adafb2ac88c1c181d953706883f73d8224ad850857c0",
+      "destinationSha256": "ca95809e38da140e4aa1adafb2ac88c1c181d953706883f73d8224ad850857c0",
+      "adaptedSourceLinks": false
+    },
+    {
+      "source": "src/main/resources/prompts/itinerary-plan-agent-system.md",
+      "destination": "resources/prompts/itinerary-plan-agent-system.md",
+      "sourceSha256": "cfa480257d77d92ece25cc30ef916d3fc870cd593f3e77e17d3afbcf2835c114",
+      "destinationSha256": "cfa480257d77d92ece25cc30ef916d3fc870cd593f3e77e17d3afbcf2835c114",
+      "adaptedSourceLinks": false
+    },
+    {
+      "source": "src/main/resources/prompts/itinerary-review-agent-system.md",
+      "destination": "resources/prompts/itinerary-review-agent-system.md",
+      "sourceSha256": "41777c0a66cd7a381704e9c1e51ac34dec39dd6eacee3662da7dffa95f887bb0",
+      "destinationSha256": "41777c0a66cd7a381704e9c1e51ac34dec39dd6eacee3662da7dffa95f887bb0",
+      "adaptedSourceLinks": false
+    },
+    {
+      "source": "src/main/resources/prompts/master-agent-system.md",
+      "destination": "resources/prompts/master-agent-system.md",
+      "sourceSha256": "b23f12d3d8011065b43328070a3468e56425ef3b54a497f76484ee04c6904db8",
+      "destinationSha256": "b23f12d3d8011065b43328070a3468e56425ef3b54a497f76484ee04c6904db8",
+      "adaptedSourceLinks": false
+    },
+    {
+      "source": "src/main/resources/prompts/query-rewriting-agent-system.md",
+      "destination": "resources/prompts/query-rewriting-agent-system.md",
+      "sourceSha256": "fd0e8515af0f40e28347a1b60e0b568ddb4a52da56ac050ff107bf8c9ef26992",
+      "destinationSha256": "fd0e8515af0f40e28347a1b60e0b568ddb4a52da56ac050ff107bf8c9ef26992",
+      "adaptedSourceLinks": false
+    },
+    {
+      "source": "src/main/resources/prompts/question-recommendation-agent-system.md",
+      "destination": "resources/prompts/question-recommendation-agent-system.md",
+      "sourceSha256": "648bc60af41594971bfeba5742743d738ea400c33cb838f40ed5164c2e61d47f",
+      "destinationSha256": "648bc60af41594971bfeba5742743d738ea400c33cb838f40ed5164c2e61d47f",
+      "adaptedSourceLinks": false
+    },
+    {
+      "source": "src/main/resources/prompts/reimbursement-agent-system.md",
+      "destination": "resources/prompts/reimbursement-agent-system.md",
+      "sourceSha256": "1a08f95c82adeffa123b263d0bab55810008ef3483d5ff20ad63021726a7653f",
+      "destinationSha256": "1a08f95c82adeffa123b263d0bab55810008ef3483d5ff20ad63021726a7653f",
+      "adaptedSourceLinks": false
+    },
+    {
+      "source": "src/main/resources/prompts/review/preference-assessor.md",
+      "destination": "resources/prompts/review/preference-assessor.md",
+      "sourceSha256": "6e5cd72434020cda27de897c5a0d03808954c4886d3e260f91215f6020492bc3",
+      "destinationSha256": "6e5cd72434020cda27de897c5a0d03808954c4886d3e260f91215f6020492bc3",
+      "adaptedSourceLinks": false
+    },
+    {
+      "source": "src/main/resources/prompts/review/resilience-assessor.md",
+      "destination": "resources/prompts/review/resilience-assessor.md",
+      "sourceSha256": "18ab365fbd0bf49045e59f3e9755312e2d91e6a1bbae38d9a9485e624d00705c",
+      "destinationSha256": "18ab365fbd0bf49045e59f3e9755312e2d91e6a1bbae38d9a9485e624d00705c",
+      "adaptedSourceLinks": false
+    },
+    {
+      "source": "src/main/resources/prompts/review/review-arbitrator.md",
+      "destination": "resources/prompts/review/review-arbitrator.md",
+      "sourceSha256": "29623816687b3b99c844c4fc2b6744c7491edf177f335c02f8b120f4b7e63454",
+      "destinationSha256": "29623816687b3b99c844c4fc2b6744c7491edf177f335c02f8b120f4b7e63454",
+      "adaptedSourceLinks": false
+    },
+    {
+      "source": "src/main/resources/prompts/review/trip-experience-assessor.md",
+      "destination": "resources/prompts/review/trip-experience-assessor.md",
+      "sourceSha256": "e6c1ba8883e1d626dd8bd4f7e99692031d0cc14074223a79e12f5be3537d20be",
+      "destinationSha256": "e6c1ba8883e1d626dd8bd4f7e99692031d0cc14074223a79e12f5be3537d20be",
+      "adaptedSourceLinks": false
+    },
+    {
+      "source": "src/main/resources/skills/flight-manager/inputSchema.json",
+      "destination": "resources/skills/flight-manager/inputSchema.json",
+      "sourceSha256": "5b98388c59a375844431e7986b953ebdfdb42aeed64df3bd8e6f4d2d148c69ae",
+      "destinationSha256": "5b98388c59a375844431e7986b953ebdfdb42aeed64df3bd8e6f4d2d148c69ae",
+      "adaptedSourceLinks": false
+    },
+    {
+      "source": "src/main/resources/skills/flight-manager/reference.md",
+      "destination": "resources/skills/flight-manager/reference.md",
+      "sourceSha256": "a8d0b09c989b4130a68c3ea332a4fb71a81c7a539674e690ae54ae6f17f03182",
+      "destinationSha256": "a8d0b09c989b4130a68c3ea332a4fb71a81c7a539674e690ae54ae6f17f03182",
+      "adaptedSourceLinks": false
+    },
+    {
+      "source": "src/main/resources/skills/flight-manager/SKILL.md",
+      "destination": "resources/skills/flight-manager/SKILL.md",
+      "sourceSha256": "55794f2f133c84a19196fe408d967e9a5558d8904151e3348026d1cb8991baf5",
+      "destinationSha256": "55794f2f133c84a19196fe408d967e9a5558d8904151e3348026d1cb8991baf5",
+      "adaptedSourceLinks": false
+    },
+    {
+      "source": "src/main/resources/skills/flyai/references/ai-search.md",
+      "destination": "resources/skills/flyai/references/ai-search.md",
+      "sourceSha256": "fd55d192ab0822cae366f685c73a5c49f35b1b6610bea4b1e79df5ad44c0a3be",
+      "destinationSha256": "fd55d192ab0822cae366f685c73a5c49f35b1b6610bea4b1e79df5ad44c0a3be",
+      "adaptedSourceLinks": false
+    },
+    {
+      "source": "src/main/resources/skills/flyai/references/keyword-search.md",
+      "destination": "resources/skills/flyai/references/keyword-search.md",
+      "sourceSha256": "06ce6ce4b14229bedadcfa29ae6bfbfdb7e8c02a7799dc07853661edefb68a12",
+      "destinationSha256": "06ce6ce4b14229bedadcfa29ae6bfbfdb7e8c02a7799dc07853661edefb68a12",
+      "adaptedSourceLinks": false
+    },
+    {
+      "source": "src/main/resources/skills/flyai/references/search-flight.md",
+      "destination": "resources/skills/flyai/references/search-flight.md",
+      "sourceSha256": "760a6be9ede3660be1929448be3d573096dfa7006a21cc4ff36d00c9111b95e6",
+      "destinationSha256": "760a6be9ede3660be1929448be3d573096dfa7006a21cc4ff36d00c9111b95e6",
+      "adaptedSourceLinks": false
+    },
+    {
+      "source": "src/main/resources/skills/flyai/references/search-poi.md",
+      "destination": "resources/skills/flyai/references/search-poi.md",
+      "sourceSha256": "0b2c14b20f0632ab1c28e2382ac703a88a9f7806d334837d1decedc0f3e407a7",
+      "destinationSha256": "0b2c14b20f0632ab1c28e2382ac703a88a9f7806d334837d1decedc0f3e407a7",
+      "adaptedSourceLinks": false
+    },
+    {
+      "source": "src/main/resources/skills/flyai/references/search-train.md",
+      "destination": "resources/skills/flyai/references/search-train.md",
+      "sourceSha256": "6f0900e0c673208748683946440abe3443e71c022726b44e54c6ef9bd8ff0188",
+      "destinationSha256": "6f0900e0c673208748683946440abe3443e71c022726b44e54c6ef9bd8ff0188",
+      "adaptedSourceLinks": false
+    },
+    {
+      "source": "src/main/resources/skills/flyai/SKILL.md",
+      "destination": "resources/skills/flyai/SKILL.md",
+      "sourceSha256": "dfc958da46b01a755f856a5214d62ecae52720b59202fa23a1e25622e65f2343",
+      "destinationSha256": "dfc958da46b01a755f856a5214d62ecae52720b59202fa23a1e25622e65f2343",
+      "adaptedSourceLinks": false
+    },
+    {
+      "source": "src/main/resources/skills/html-plan/SKILL.md",
+      "destination": "resources/skills/html-plan/SKILL.md",
+      "sourceSha256": "fdd1bbd733fcbb56ea61f2b581151707329f32bc93b32a197ff8d79758e3b410",
+      "destinationSha256": "fdd1bbd733fcbb56ea61f2b581151707329f32bc93b32a197ff8d79758e3b410",
+      "adaptedSourceLinks": false
+    },
+    {
+      "source": "src/main/resources/skills/reimbursement/SKILL.md",
+      "destination": "resources/skills/reimbursement/SKILL.md",
+      "sourceSha256": "d0a38e10e72d1d0182351bb8aa0c481c891094b95a8f1833774ccb98f13b0720",
+      "destinationSha256": "d0a38e10e72d1d0182351bb8aa0c481c891094b95a8f1833774ccb98f13b0720",
+      "adaptedSourceLinks": false
+    },
+    {
+      "source": "src/main/resources/skills/rolling-go-hotel/references/cli-params.md",
+      "destination": "resources/skills/rolling-go-hotel/references/cli-params.md",
+      "sourceSha256": "8a115490486f308b664fc2fbcb209de860273d829d0d7c44132971e230c10ccf",
+      "destinationSha256": "8a115490486f308b664fc2fbcb209de860273d829d0d7c44132971e230c10ccf",
+      "adaptedSourceLinks": false
+    },
+    {
+      "source": "src/main/resources/skills/rolling-go-hotel/scripts/.gitkeep",
+      "destination": "resources/skills/rolling-go-hotel/scripts/.gitkeep",
+      "sourceSha256": "90f852c8f0fdacc302285e126fc82fc8f2159765f2d24ed218c38b9d239c8836",
+      "destinationSha256": "90f852c8f0fdacc302285e126fc82fc8f2159765f2d24ed218c38b9d239c8836",
+      "adaptedSourceLinks": false
+    },
+    {
+      "source": "src/main/resources/skills/rolling-go-hotel/scripts/install.py",
+      "destination": "resources/skills/rolling-go-hotel/scripts/install.py",
+      "sourceSha256": "9221e2805b3733e5aaeabdce2fa3bab0fe1e5c15b8c332fc3ac12468b971f485",
+      "destinationSha256": "9221e2805b3733e5aaeabdce2fa3bab0fe1e5c15b8c332fc3ac12468b971f485",
+      "adaptedSourceLinks": false
+    },
+    {
+      "source": "src/main/resources/skills/rolling-go-hotel/SKILL.md",
+      "destination": "resources/skills/rolling-go-hotel/SKILL.md",
+      "sourceSha256": "4315571c7b478e46b545e7d76903e9311f0b108e5bb3c2adc3c539c830b4acbe",
+      "destinationSha256": "4315571c7b478e46b545e7d76903e9311f0b108e5bb3c2adc3c539c830b4acbe",
+      "adaptedSourceLinks": false
+    },
+    {
+      "source": "src/main/resources/skills/tuniu-cli/references/common.md",
+      "destination": "resources/skills/tuniu-cli/references/common.md",
+      "sourceSha256": "b4fd8af5822262aba6ae7d8bcad11917dd32222385636dd21460cc219bfb8682",
+      "destinationSha256": "b4fd8af5822262aba6ae7d8bcad11917dd32222385636dd21460cc219bfb8682",
+      "adaptedSourceLinks": false
+    },
+    {
+      "source": "src/main/resources/skills/tuniu-cli/references/flight.md",
+      "destination": "resources/skills/tuniu-cli/references/flight.md",
+      "sourceSha256": "d9e56d124e71a9236ced1169f0d870f90acc80eca9ff6a59ca80107854efbc1f",
+      "destinationSha256": "d9e56d124e71a9236ced1169f0d870f90acc80eca9ff6a59ca80107854efbc1f",
+      "adaptedSourceLinks": false
+    },
+    {
+      "source": "src/main/resources/skills/tuniu-cli/references/hotel.md",
+      "destination": "resources/skills/tuniu-cli/references/hotel.md",
+      "sourceSha256": "5365293ffd2852a2a68fd2cdfadf0a4aa6cf55aaefd3c0f4f234f13d847bc7f4",
+      "destinationSha256": "5365293ffd2852a2a68fd2cdfadf0a4aa6cf55aaefd3c0f4f234f13d847bc7f4",
+      "adaptedSourceLinks": false
+    },
+    {
+      "source": "src/main/resources/skills/tuniu-cli/references/setup.md",
+      "destination": "resources/skills/tuniu-cli/references/setup.md",
+      "sourceSha256": "7429a495938c0c6236d28a7b7c8ac7713053567860061f4c0fb8c064e62f8a3e",
+      "destinationSha256": "7429a495938c0c6236d28a7b7c8ac7713053567860061f4c0fb8c064e62f8a3e",
+      "adaptedSourceLinks": false
+    },
+    {
+      "source": "src/main/resources/skills/tuniu-cli/references/train.md",
+      "destination": "resources/skills/tuniu-cli/references/train.md",
+      "sourceSha256": "63ab13182869055196b82647762b4bb866cf661bbae678ee148e35ce322d6a1c",
+      "destinationSha256": "63ab13182869055196b82647762b4bb866cf661bbae678ee148e35ce322d6a1c",
+      "adaptedSourceLinks": false
+    },
+    {
+      "source": "src/main/resources/skills/tuniu-cli/scripts/setup.sh",
+      "destination": "resources/skills/tuniu-cli/scripts/setup.sh",
+      "sourceSha256": "b4f9cb429de32e9f9332b69d1369059c4e177fed9d3ca5020e37b5760ba4f17b",
+      "destinationSha256": "b4f9cb429de32e9f9332b69d1369059c4e177fed9d3ca5020e37b5760ba4f17b",
+      "adaptedSourceLinks": false
+    },
+    {
+      "source": "src/main/resources/skills/tuniu-cli/SKILL.md",
+      "destination": "resources/skills/tuniu-cli/SKILL.md",
+      "sourceSha256": "5b13dc5227d0f69809b4263b72c9c6d7b0180bfeb2153dafe71578123e34909a",
+      "destinationSha256": "5b13dc5227d0f69809b4263b72c9c6d7b0180bfeb2153dafe71578123e34909a",
+      "adaptedSourceLinks": false
+    },
+    {
+      "source": "README.md",
+      "destination": "docs/Java项目README.md",
+      "sourceSha256": "b36acb94e50e8c45c67cb5c5a3d3533ca597e21502b9e52a0b63b043f0821cc7",
+      "destinationSha256": "b36acb94e50e8c45c67cb5c5a3d3533ca597e21502b9e52a0b63b043f0821cc7",
+      "adaptedSourceLinks": false
+    },
+    {
+      "source": "src/SKILL对比.md",
+      "destination": "docs/SKILL对比.md",
+      "sourceSha256": "6e5f875147c7a126f55bed52eb2820fd3caf260082cb53af81f3f258181db0da",
+      "destinationSha256": "6e5f875147c7a126f55bed52eb2820fd3caf260082cb53af81f3f258181db0da",
+      "adaptedSourceLinks": false
+    }
+  ],
+  "createdFiles": [
+    "README.md",
+    ".gitignore",
+    "frontend/.env.example",
+    "docs/迁移文件清单.json"
+  ],
+  "excluded": [
+    "node_modules",
+    "dist",
+    "dist-ssr",
+    ".git",
+    ".idea",
+    ".vscode",
+    ".workbuddy",
+    "*.local",
+    ".env* (except newly created .env.example)",
+    "*.log",
+    "*.tsbuildinfo",
+    "src/main/java",
+    "src/test",
+    "pom.xml",
+    "src/main/resources/application.yml",
+    "src/main/resources/logback-spring.xml"
+  ]
+}
